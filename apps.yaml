@@ -1,0 +1,4 @@
+---
+hewalex2mqtt:
+  module: hewalex2mqtt
+  class: Hewalex2MQTT
