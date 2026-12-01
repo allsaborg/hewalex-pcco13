@@ -3,7 +3,7 @@
 
 Ten projekt pozwala na **bezpieczny podgląd na żywo** wszystkich parametrów pompy ciepła Hewalex PCCO (sterownik G426 + jednostka zewnętrzna) w **Home Assistant** bez korzystania z chmury eKontrol.
 
-Skrypt działa jako **pasywny podsłuch (sniffer)** na magistrali **RS485-1** – niczego nie wysyła i nie zakłóca pracy sterownika. Po prostu „podsłuchuje” rozmowę między sterownikiem w domu a jednostką zewnętrzną i wysyła odczytane temperatury, ciśnienia, obroty sprężarki i zużycie prądu do Home Assistanta.
+Skrypt działa jako **pasywny podsłuch (sniffer)** na magistrali **RS485-1** – niczego nie wysyła i nie zakłóca pracy sterownika. Po prostu „podsłuchuje” rozmowę między sterownikiem w domu a panelem i wysyła odczytane temperatury, ciśnienia, obroty sprężarki i zużycie prądu do Home Assistanta.
 
 ---
 
@@ -21,7 +21,7 @@ Skrypt działa jako **pasywny podsłuch (sniffer)** na magistrali **RS485-1** �
 
 > **WAŻNE:** Przed podłączaniem przewodów wyłącz zasilanie sterownika pompy ciepła dla bezpieczeństwa!
 
-1. W sterowniku pompy ciepła (moduł PG-426) znajdź złącze komunikacyjne **RS485-1** (to jest to samo złącze, którym sterownik komunikuje się z jednostką zewnętrzną – wpinamy się równolegle pod te same zaciski).
+1. W sterowniku pompy ciepła (moduł PG-426) znajdź złącze komunikacyjne **RS485-1** (to jest to samo złącze, którym sterownik komunikuje się z panelem – wpinamy się równolegle pod te same zaciski).
 2. Połącz konwerter USB-RS485 ze sterownikiem dwoma przewodami:
    * Zacisk **A** w konwerterze ---> zacisk **A** w złączu **RS485-1**
    * Zacisk **B** w konwerterze ---> zacisk **B** w złączu **RS485-1**
